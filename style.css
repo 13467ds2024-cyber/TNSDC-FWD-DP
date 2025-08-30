@@ -1,0 +1,19 @@
+/* Custom styles */
+body {
+    font-family: 'Inter', sans-serif;
+    cursor: auto;
+}
+
+/* Profile image hover */
+.profile-image:hover {
+    transform: scale(1.1);
+}
+
+/* Optional: About, Education, Contact hover effects */
+.about-section:hover,
+.education-section:hover,
+.contact-section:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    border: 2px solid #A855F7; /* Tailwind purple-500 */
+}
